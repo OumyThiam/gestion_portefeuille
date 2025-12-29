@@ -1,0 +1,176 @@
+/* ==============================
+   VARIABLES (THEME)
+============================== */
+:root {
+  --bg-main: #0B0B0B;
+  --bg-card: rgba(255,255,255,0.04);
+  --border-soft: rgba(255,255,255,0.08);
+
+  --text-main: #F1F1F1;
+  --text-secondary: #A0A0A0;
+
+  --accent: #04BBFF;
+  --accent-glow: rgba(4,187,255,0.35);
+}
+
+/* ==============================
+   BASE
+============================== */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+a, a:visited {
+  color: var(--text-main);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* ==============================
+   TYPOGRAPHY
+============================== */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  text-align: left;
+}
+
+h2 {
+  margin-top: 20px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 620px;
+ text-align: left;
+}
+
+h3 {
+  font-weight: 500;
+  text-align: left;
+  color: var(--text-secondary);
+}
+
+p {
+  margin: 0 0 20px 0;
+}
+
+strong {
+  color: var(--accent);
+}
+
+/* ==============================
+   HEADER
+============================== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; 
+  gap: 12px;
+  padding: 20px 40px;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+/* ==============================
+   HOME / HERO
+============================== */
+.index {
+  background: var(--bg-main);
+}
+
+.home {
+  padding: 10px 1vw;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* ==============================
+   PANEL / CARDS
+============================== */
+.panel {
+  display: flex;
+  gap: 60px;
+  margin-top: 48px;
+}
+
+.panel article {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panel article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 30px var(--accent-glow);
+}
+
+/* ==============================
+   IMAGES
+============================== */
+.image_port {
+  width: 180px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 12px rgba(4,187,255,0.25));
+}
+
+.img_home {
+  width: 100%;
+  max-width: 620px;
+}
+
+/* ==============================
+   BUTTON
+============================== */
+.button {
+  margin-top: 12px;
+  padding: 14px 28px;
+  border-radius: 12px;
+  color: var(--accent);
+  font-weight: 600;
+  border: 1px solid rgba(4,187,255,0.4);
+  background: rgba(4,187,255,0.12);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background: rgba(4,187,255,0.25);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+
+
+
+/* ==============================
+   UTILITIES
+============================== */
+.center {
+  text-align: center;
+}
+
